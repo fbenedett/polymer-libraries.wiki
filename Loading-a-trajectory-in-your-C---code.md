@@ -20,7 +20,7 @@ To do that we use the following code:
 Congratulations! With this small piece of code you have loaded the file into one dimensional array.
 The routine "frames_atoms_size" initialize the two variables "num_frames" and "num_atoms_sim", these two variable contain respectively the number of frames in the simulation and the number of atoms.
 After this the routine "load_matrix" put in the array "temp_data" the trajectory contained in the file "output.dat".
-To compile the code one have to use the following command:
-g++ -fopenmp -O3 -llapack  namefile.cpp Tstatistic.cpp -o namefile_out
+To compile the code one have to use the following command:  
+g++ -fopenmp -O3 -llapack  namefile.cpp Tstatistic.cpp -o namefile_out  
 We will explain later the use of "Tstatistic.cpp", for the moment consider it as an essential external file useful to compile your file.
 
