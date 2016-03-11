@@ -12,4 +12,4 @@ In molecular dynamics a beaded chain is a chain made of points with a given pote
 - Alexander polynomials (to identify knots).
 
 
-The routines were developed to solve the problems that were arising during my project and so they may have a particular format for the data and some assumption regarding the indexing of the beads.  These assumptions will be explained in the wiki.
+The routines were developed to solve the problems that were arising during my project and so they may have a particular format for the data and some assumption regarding the indexing of the beads. The trajectories that I usually use and for which this code was developed were obtained with "HooMD-Blue". The assumptions used to develop the routine will be explained in the wiki.
