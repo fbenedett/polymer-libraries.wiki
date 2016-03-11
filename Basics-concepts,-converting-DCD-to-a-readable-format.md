@@ -7,7 +7,7 @@ To convert a trajectory generated with HooMD-Blue we developed a small script th
     dcdfile="$2"
     outputfile="$3"
     tmpfile=${outputfile}.psf.tmp
-    #pathtoscript=${0/to_dat/} #"/home/fbenedet/hoomd_simulations"
+    #pathtoscript=${0/to_dat/}
 
     #convert xml file to psf
     vmd -hoomd "${xmlfile}" -dispdev text -eofexit -args $tmpfile <<EOF
