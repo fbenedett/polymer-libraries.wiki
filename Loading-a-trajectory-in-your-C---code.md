@@ -6,12 +6,10 @@ To do that we use the following code:
     #include "polymer_lib.h"
     int main(){
      // Here we read, convert and load the input file called output.dat 
-     string s;
      int num_frames, num_atoms, coords=3;
-     double *data;
-     s="output.dat";
+     string s="output.dat";
      frames_atoms_size(s, num_frames, num_atoms);
-     data=new double[num_atoms*num_frames*coords];
+     double *data=new double[num_atoms*num_frames*coords];
      load_matrix(data, s);
      
      return 0;
