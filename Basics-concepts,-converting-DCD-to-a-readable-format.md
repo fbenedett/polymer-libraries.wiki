@@ -27,8 +27,8 @@ The file should be made executable and it should be used as following:
 
 The script require: VMD and catdcd installed in your /usr/bin/ directory.
 
-Let's give an example for the output format.  To make the example easy let's imagine a system composed by three particles at two different time frames.   The output would be the following:
-3
+Let's give an example for the output format.  To make the example easy let's imagine a system composed by three particles at two different time frames.   The output would be the following:  
+3  
 x1_t1, y1_t1, z1_t1  
 x2_t1, y2_t1, z2_t1  
 x3_t1, y3_t1, x3_t1  
