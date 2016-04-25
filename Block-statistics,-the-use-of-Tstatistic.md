@@ -27,9 +27,10 @@ To save a statistic from a Tstatistic object (in this example "a"):
 `ofstream outfile;`  
 `outfile.open("saved_stat.txt");`  
 `outfile<<a;`  
+`outfile.close();`  
 
-Saving can be done in a similar way:
+Load a previous state of a given statistic can be done in a similar way:  
 `ifstream infile;`  
 `infile.open("saved_stat.txt");`  
 `infile>>a;`  
-
+`infile.close();`  
