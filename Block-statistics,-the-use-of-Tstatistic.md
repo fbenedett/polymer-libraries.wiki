@@ -6,17 +6,17 @@ Imagine now to have a vector of data, it can be a list of radius of gyration val
 
 
 `#include "polymer_lib.h"`
-... //more include and other code
-int main(){
-... // more code, to read a file or a trajectory
+`... //more include and other code`
+`int main(){`
+`... // more code, to read a file or a trajectory`
 
-Tstatistic a;  // declaring a Tstatistic object
-for(int i=0; i<Rgvect.size();++i)  
-  a.Add(Rgvect[i]);  //adding to the Tstatistic object a list of values
+`Tstatistic a;  // declaring a Tstatistic object`
+`for(int i=0; i<Rgvect.size();++i)  `
+  `a.Add(Rgvect[i]);  //adding to the Tstatistic object a list of values`
 
-int best_bin=a.Get_koptimal();  
-double MeanSq=a.GetMeanSquare(best_bin);  //obtaining the best estimation of the Mean Square  
-double aver=a.GetAverage(best_bin);  
+`int best_bin=a.Get_koptimal();  `
+`double MeanSq=a.GetMeanSquare(best_bin);  //obtaining the best estimation of the Mean Square  `
+`double aver=a.GetAverage(best_bin);  `
 
 With this code we have created and used a Tstatistic object to correctly estimate the mean square (also the average can be estimated but it's not different from the traditional one).
 
