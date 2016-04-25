@@ -1,5 +1,5 @@
 A proper definition of writhe can be found in wikipedia:  https://en.wikipedia.org/wiki/Writhe  .
-In the simulations where the polymer torsion is considered it this quantity can be useful.  Simulations that want to reproduce DNA behavior may want to calculate this quantity (as also the twist of a chain).
+In the simulations where the polymer torsion is considered this quantity can be useful.  Simulations that want to reproduce DNA behavior may want to calculate this observable (as also the twist of a chain).
 Polymer-libraries offer several routine to compute this value for a chain (open or closed), let's see them:
 
 double writhe_of_frame(double *chain_x, double *chain_y, double *chain_z, long NbSegments)  
