@@ -13,7 +13,7 @@ There is one last function that involve the estimation of the writhe, this routi
 This behavior make sense if the chain is closed, in fact if we want to estimate the writhe around the last point of a chain (let's say the point N-1) we will need to consider the points in the window "N-1-half_window_size" and "0+half_window_size" (the start of the chain).
 On the reverse, in all the cases where the indexes for the window are bigger than 0 and smaller than "N" (size of the chain) we are in cases where the topology of the chain does not matter.  
 The routine for this is:
-void get_writhe_new(vector<int> half_windows_sizes,const vector<double> &x,const vector<double> &y,const vector<double> &z,vector<vector<double> > & writhe)
+void get_writhe_new(vector<int> half_windows_sizes,const vector<double> &x,const vector<double> &y,const vector<double> &z,vector<vector<double> > & writhe)  
 Where half_windows_sizes is a vector that contain all the size we are interested in, the vectors x,y,z that contain the coordinates of the chain and a final vector of vector that will store all the values of writhe for a given position for a given window size.
 
 
