@@ -18,9 +18,18 @@ Imagine now to have a vector of data, it can be a list of radius of gyration val
 `double MeanSq=a.GetMeanSquare(best_bin);  //obtaining the best estimation of the Mean Square`  
 `double aver=a.GetAverage(best_bin);`  
 
-With this code we have created and used a Tstatistic object to correctly estimate the mean square (also the average can be estimated but it's not different from the traditional one).
+With this code we have created and used a Tstatistic object to correctly estimate the mean square (also the average can be estimated but it's not different from the traditional one).  Internally, Tstatistic, contain a list of bins, each of them offer an estimation of the error.  Using the function "Get_koptimal()" we point to the best bin that estimate the error.
 
 Tstatistic offer also the possibility to store the current status of the statistic on a file such that, if another consecutive chunk of data is generated, it would be possible to extend and improve the statistic.
 
+To save a statistic from a Tstatistic object (in this example "a"):
 
+`ofstream outfile;`  
+`outfile.open("saved_stat.txt");`  
+`outfile<<a;`  
+
+Saving can be done in a similar way:
+`ifstream infile;`  
+`infile.open("saved_stat.txt");`  
+`infile>>a;`  
 
